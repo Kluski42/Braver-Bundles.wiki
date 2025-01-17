@@ -1,3 +1,3 @@
-# Welcome to the Braver-Bundles wiki!
+# Welcome to the Braver Bundles wiki!
 
 It's a WIP :P
